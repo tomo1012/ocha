@@ -1,0 +1,232 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 休憩所全体 */
+.rest-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* 休憩所のご案内 */
+.welcome {
+    background-color: #fff0f8;
+    border: 2px dashed #ff69b4;
+    padding: 25px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.welcome h2 {
+    color: #ff1493;
+    font-size: 22px;
+}
+
+/* お馬さん */
+.horse-icon {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+/* 各コーナーの見出し */
+.section-title {
+    background-color: #ff69b4;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px;
+    margin-top: 0;
+}
+
+/* 返答例コーナー */
+.response-section {
+    margin-bottom: 30px;
+}
+
+/* 返答例1件分 */
+.response-item {
+    background-color: #e0ffff;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.response-item h3 {
+    color: #333399;
+    font-size: 18px;
+    border-bottom: 2px dotted #ff69b4;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* 相手のひとこと */
+.question-box {
+    background-color: #ffffff;
+    border: 1px solid #c0c0c0;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* 返答例 */
+.answer-box {
+    background-color: #fff0f8;
+    border: 1px solid #ff69b4;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* 項目名 */
+.item-label {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* 相手の言葉 */
+.question-text {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* 返答の言葉 */
+.answer-text {
+    color: #ff1493;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* Tips */
+.tips-box {
+    background-color: #f0fff0;
+    border: 1px dashed #66aa66;
+    padding: 15px;
+}
+
+.tips-box h4 {
+    color: #228b22;
+    margin: 0;
+}
+
+.tips-box p {
+    margin-bottom: 0;
+}
+
+/* コードT */
+.code-t {
+    background-color: #fff0f8;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* サラブレッド杯 */
+.race-box {
+    background-color: #ffffe0;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* 準備中メッセージ */
+.coming-soon {
+    color: #ff1493;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* 白モフ */
+.shiromofu {
+    background-color: #e0ffff;
+    border: 2px dashed #ff69b4;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.shiromofu-face {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .rest-box {
+        padding: 10px;
+    }
+
+    .welcome {
+        padding: 15px;
+    }
+
+    .welcome h2 {
+        font-size: 18px;
+    }
+
+    .response-item {
+        padding: 12px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    .question-text,
+    .answer-text {
+        font-size: 16px;
+    }
+
+    .shiromofu-face {
+        font-size: 28px;
+    }
+}

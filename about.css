@@ -1,0 +1,293 @@
+/* ==============================
+   ページ全体
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 15px;
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   ヘッダー
+============================== */
+
+.about-header {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.about-header h1 {
+    margin: 0;
+    color: #ff1493;
+    font-size: 36px;
+    text-shadow: 2px 2px #ffffff;
+}
+
+.about-header p {
+    margin: 5px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   メインコンテンツ
+============================== */
+
+.about-container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+.about-section {
+    padding: 20px 0;
+    border-bottom: 2px dotted #ff69b4;
+}
+
+.about-section:first-child {
+    padding-top: 0;
+}
+
+.about-section:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.about-section h2 {
+    margin: 0 0 20px;
+    padding: 5px 10px;
+    background-color: #e0ffff;
+    border-left: 5px solid #ff69b4;
+    font-size: 18px;
+}
+
+
+/* ==============================
+   結社の紹介
+============================== */
+
+.introduction {
+    padding: 10px;
+    text-align: center;
+}
+
+.introduction p {
+    margin: 12px 0;
+}
+
+.introduction .motto {
+    margin-top: 25px;
+    color: #ff1493;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   構成員の紹介
+============================== */
+
+.member-heading {
+    margin: 25px 0 15px;
+    color: #ff1493;
+    font-size: 18px;
+    text-align: center;
+}
+
+
+/* レギュラーメンバー：2列 */
+
+.regular-members {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+
+/* スペシャルゲスト：3列 */
+
+.guest-members {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+
+/* プロフィールカード共通 */
+
+.member-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ff69b4;
+    background-color: #fff0f8;
+}
+
+
+/* ゲストメンバーの配色 */
+
+.guest-members .member-card {
+    background-color: #e0ffff;
+    border-color: #9999cc;
+}
+
+
+/* シンボルマーク */
+
+.member-symbol {
+    margin: 10px 0;
+    font-size: 36px;
+    text-align: center;
+}
+
+
+/* メンバー名 */
+
+.member-card h4 {
+    margin: 0 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #ff69b4;
+    font-size: 18px;
+    text-align: center;
+}
+
+
+/* プロフィール項目 */
+
+.member-card dl {
+    margin: 0 0 15px;
+}
+
+.member-card dt {
+    color: #cc3399;
+    font-weight: bold;
+}
+
+.member-card dd {
+    margin: 0 0 10px 12px;
+}
+
+
+/* メンバーのひとこと */
+
+.member-comment {
+    margin: auto 0 0;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px dashed #ff69b4;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+/* ==============================
+   結社の活動内容
+============================== */
+
+.activity-list {
+    padding: 0 10px;
+    list-style: none;
+}
+
+.activity-list li {
+    position: relative;
+    margin-bottom: 10px;
+    padding-left: 30px;
+}
+
+.activity-list li::before {
+    content: "🍵";
+    position: absolute;
+    left: 0;
+}
+
+
+/* ==============================
+   入会資格・会員規約
+============================== */
+
+.rule-list {
+    padding-left: 30px;
+}
+
+.rule-list li {
+    margin-bottom: 10px;
+}
+
+.rule-heading {
+    margin-top: 25px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ff69b4;
+    color: #333399;
+    font-size: 16px;
+}
+
+
+/* ==============================
+   フッター
+============================== */
+
+.about-footer {
+    margin: 25px auto;
+    text-align: center;
+    font-size: 11px;
+    font-style: italic;
+}
+
+.about-footer a {
+    color: #333399;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.about-footer a:hover {
+    color: #ff1493;
+}
+
+
+/* ==============================
+   スマートフォン対応
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .about-container {
+        padding: 12px;
+    }
+
+    .regular-members,
+    .guest-members {
+        grid-template-columns: 1fr;
+    }
+
+    .about-header h1 {
+        font-size: 28px;
+    }
+
+    .member-heading {
+        font-size: 16px;
+    }
+
+    .introduction .motto {
+        font-size: 18px;
+    }
+
+}

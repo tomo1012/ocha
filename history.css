@@ -1,0 +1,160 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 更新履歴全体の枠 */
+.history-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* 白モフ */
+.shiromofu {
+    background-color: #fff0f8;
+    border: 2px dashed #ff69b4;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.shiromofu-face {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* 年月ごとの更新履歴 */
+.history-month {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+/* 年月の見出し */
+.history-month h2 {
+    background-color: #ff69b4;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px 15px;
+    margin-bottom: 0;
+}
+
+/* 更新履歴リスト */
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* 更新履歴1件分 */
+.history-list li {
+    padding: 15px;
+    border-bottom: 1px dotted #ff69b4;
+}
+
+/* 奇数行 */
+.history-list li:nth-child(odd) {
+    background-color: #fff0f8;
+}
+
+/* 偶数行 */
+.history-list li:nth-child(even) {
+    background-color: #e0ffff;
+}
+
+/* 更新日 */
+.history-list time {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 更新内容 */
+.history-list p {
+    margin: 8px 0 0;
+    line-height: 1.8;
+}
+
+/* NEW!! マーク */
+.new-mark {
+    color: #ff0000;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 10px;
+}
+
+/* 更新履歴内のリンク */
+.history-list a {
+    color: #0000ff;
+}
+
+.history-list a:hover {
+    color: #ff1493;
+}
+
+/* 工事中メッセージ */
+.under-construction {
+    color: #ff1493;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .history-box {
+        padding: 10px;
+    }
+
+    .history-month h2 {
+        font-size: 18px;
+    }
+
+    .history-list li {
+        padding: 10px;
+    }
+}

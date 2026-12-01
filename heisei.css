@@ -1,0 +1,288 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 資料室全体 */
+.archive-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #faf7ed;
+    border: 6px double #333366;
+    color: #333366;
+    font-family: "Yu Mincho", "游明朝", "MS PMincho",
+                 "ＭＳ Ｐ明朝", serif;
+    line-height: 1.8;
+}
+
+/* 資料室の概要 */
+.archive-introduction {
+    padding: 15px 10px 25px;
+    margin-bottom: 25px;
+    border-bottom: 3px double #333366;
+}
+
+/* 所属機関 */
+.institution {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* 資料室の正式名称 */
+.archive-title {
+    font-size: 32px;
+    letter-spacing: 5px;
+    margin: 20px 0 10px;
+}
+
+/* 対象年代 */
+.period {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* 各資料室の見出し */
+.section-title {
+    font-size: 22px;
+    letter-spacing: 3px;
+    border-bottom: 3px double #333366;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* 資料分類一覧 */
+.classification-box {
+    background-color: #ffffff;
+    border: 1px solid #999999;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* 各資料室 */
+.archive-item {
+    position: relative;
+    padding: 15px 10px;
+    border-bottom: 1px solid #b5b5b5;
+    text-align: left;
+}
+
+/* 最後の資料室の下線を消す */
+.archive-item:last-child {
+    border-bottom: none;
+}
+
+/* 資料室の名称 */
+.archive-item h3 {
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.archive-item p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+/* 資料の整理状況 */
+.archive-item .archive-status {
+    font-size: 12px;
+    color: #777777;
+    text-align: right;
+    letter-spacing: 2px;
+}
+
+/* 本日の収蔵資料 */
+.exhibit-box {
+    background-color: #eee8d5;
+    border: 3px double #999999;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* 資料番号 */
+.document-number {
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+/* 資料分類 */
+.document-category {
+    font-size: 13px;
+}
+
+/* 展示する言葉 */
+.exhibit-word {
+    color: #ff1493;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+/* 資料の詳細 */
+.document-details {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr);
+    text-align: left;
+    background-color: #ffffff;
+    border: 1px solid #999999;
+}
+
+/* 資料の項目名 */
+.document-details dt {
+    background-color: #e5e5e5;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 1px solid #cccccc;
+}
+
+/* 資料の説明 */
+.document-details dd {
+    margin: 0;
+    padding: 10px;
+    border-bottom: 1px solid #cccccc;
+}
+
+/* 資料の注記 */
+.document-note {
+    font-size: 12px;
+    color: #666666;
+}
+
+/* 資料収集について */
+.collection-box {
+    background-color: #ffffff;
+    border: 1px solid #999999;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* 資料整理担当 */
+.staff-box {
+    background-color: #ffffff;
+    border: 1px solid #999999;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* 白モフのお顔 */
+.shiromofu-face {
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* 担当者名 */
+.staff-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 白モフのコメント */
+.staff-comment {
+    color: #ff1493;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* 担当者に関する注記 */
+.staff-note {
+    font-size: 12px;
+    color: #777777;
+}
+
+/* 合言葉 */
+.slogan {
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .archive-box {
+        padding: 12px;
+    }
+
+    .archive-title {
+        font-size: 25px;
+        letter-spacing: 2px;
+    }
+
+    .section-title {
+        font-size: 19px;
+        letter-spacing: 1px;
+    }
+
+    .classification-box,
+    .exhibit-box,
+    .collection-box,
+    .staff-box {
+        padding: 15px;
+    }
+
+    .archive-item h3 {
+        font-size: 17px;
+    }
+
+    .archive-item p {
+        font-size: 14px;
+    }
+
+    .document-details {
+        grid-template-columns: 65px minmax(0, 1fr);
+        font-size: 14px;
+    }
+
+    .document-details dt,
+    .document-details dd {
+        padding: 8px;
+    }
+
+    .exhibit-word {
+        font-size: 28px;
+    }
+
+    .shiromofu-face {
+        font-size: 28px;
+    }
+}

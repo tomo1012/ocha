@@ -1,0 +1,136 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* おみくじ全体の枠 */
+.omikuji-box {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* 白モフ */
+.shiromofu {
+    margin-bottom: 20px;
+}
+
+.shiromofu-face {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* おみくじ結果の枠 */
+.result-box {
+    background-color: #fff0f8;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* 運勢 */
+.fortune {
+    color: #ff1493;
+    font-size: 48px;
+    font-weight: bold;
+    text-shadow: 2px 2px #c0c0c0;
+    margin: 10px 0;
+}
+
+/* お告げ */
+#message {
+    line-height: 1.8;
+}
+
+/* ラッキーアイテム */
+.lucky-items {
+    border-top: 2px dotted #ff69b4;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+#lucky-tea,
+#lucky-snack {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* おみくじボタン */
+#draw-button {
+    background-color: #ff69b4;
+    color: #ffffff;
+    border: 4px outset #c0c0c0;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+/* ボタンにマウスを乗せたとき */
+#draw-button:hover:not(:disabled) {
+    background-color: #ff1493;
+}
+
+/* ボタンを押したとき */
+#draw-button:active:not(:disabled) {
+    border-style: inset;
+}
+
+/* 抽選終了後のボタン */
+#draw-button:disabled {
+    background-color: #c0c0c0;
+    color: #666666;
+    cursor: default;
+}
+
+/* 抽選状況 */
+#status {
+    font-size: 13px;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .omikuji-box {
+        padding: 15px;
+    }
+
+    #draw-button {
+        width: 100%;
+        font-size: 16px;
+    }
+}

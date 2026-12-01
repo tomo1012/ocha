@@ -1,0 +1,137 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* お知らせ全体の枠 */
+.news-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* お知らせ1件分 */
+.news-item {
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+/* 奇数番目のお知らせ */
+.news-item:nth-of-type(odd) {
+    background-color: #fff0f8;
+}
+
+/* 偶数番目のお知らせ */
+.news-item:nth-of-type(even) {
+    background-color: #e0ffff;
+}
+
+/* お知らせの日付 */
+.news-date {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* NEW!! マーク */
+.new-mark {
+    color: #ff0000;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 10px;
+}
+
+/* お知らせの見出し */
+.news-item h2 {
+    color: #ff1493;
+    font-size: 22px;
+    border-bottom: 2px dotted #ff69b4;
+    padding-bottom: 10px;
+    margin-top: 5px;
+}
+
+/* お知らせ内のリンク */
+.news-item a {
+    color: #0000ff;
+    font-weight: bold;
+}
+
+.news-item a:hover {
+    color: #ff1493;
+}
+
+/* 白モフ */
+.shiromofu {
+    background-color: #fff0f8;
+    border: 2px dashed #ff69b4;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.shiromofu-face {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .news-box {
+        padding: 10px;
+    }
+
+    .news-item {
+        padding: 12px;
+    }
+
+    .news-item h2 {
+        font-size: 18px;
+    }
+}

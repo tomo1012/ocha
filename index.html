@@ -1,0 +1,184 @@
+<!-- 
+📟 アクセスカウンター	外部サービス連携で可能性あり	★★★★★
+🎯 キリ番お祝い表示	カウンター連携が必要	★★★★★
+✨ キラキラGIF・工事中画像	HTMLで設置しやすい	★★★★★
+💬 BBS風掲示板	外部掲示板やコメント欄で代用	★★★★★
+🖱️ マウスカーソルの装飾	CSS・JavaScriptで可能	★★★★★
+🎰 今日の運勢・おみくじ	JavaScriptで自作可能	★★★★☆
+🍵 白モフのひとこと	JavaScriptで自作可能	★★★★★
+🪧 Webリング・同盟バナー	HTMLリンクで実現可能	★★★★★
+📺 電光掲示板風メッセージ	CSSで自作可能	★★★★☆
+📖 ゲストブック	外部サービスなどが必要	★★★★★
+🎵 BGMプレーヤー	外部埋め込み等で検討	★★★★☆
+※全部やりたい。反省はしていない。
+ -->
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>秘密結社「お茶を。」</title>
+  <!-- CSSをリンク -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-container">
+
+  <header>
+    <!-- サイトタイトルとWELCOME -->
+    <div class="site-title">
+  <h1>
+    <img src="images/title.png" alt="秘密結社「お茶を。」" class="title-image">
+  </h1>
+    </div>
+    <div class="welcome-message">
+     <p> NO TEMPLATE! NO RULES! DRINK TEA! </p>
+     
+     
+<div class="access-counter">
+ <p>☆ あなたは ☆</p>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbzahvRO6JQyfH3C0ztSkevetvbafa4tJCIbRvjK3rvS3EuM2kd0pZWC691kjMJTh8bW/exec"
+    title="アクセスカウンター"
+    scrolling="no">
+  </iframe>
+ <p>人目のお客様です☆</p>
+</div>
+
+
+    </div>
+  </header>
+
+<main class="page-layout">
+
+  <!-- 左側：ナビゲーション -->
+  <aside class="sidebar">
+
+<nav class="site-nav">
+
+  <!-- メインメニュー -->
+  <h2>☆ MENU ☆</h2>
+  <ul>
+    <li><a href="index.html">🏠 トップページ</a></li>
+    <li><a href="about.html">🍵 結社概要</a></li>
+    <li><a href="news.html">📢 お知らせ</a></li>
+    <li><a href="history.html">📝 更新履歴</a></li>
+    <li><a href="chronicle.html">📜 結社の歴史</a></li>
+    <li><a href="bbs.html">💬 掲示板（BBS）</a></li>
+    <li><a href="omikuji.html">🎰 今日の運勢・お茶みくじ</a></li>
+  </ul>
+
+  <!-- ブログカテゴリー -->
+  <h2>☆ CATEGORY ☆</h2>
+  <ul>
+    <li><a href="tea-diary.html">☕ 今日のお茶日記</a></li>
+    <li><a href="shiromofu.html">🤖 白モフの活動報告</a></li>
+    <li><a href="world-kitchen.html">🍳 世界のお母さん食堂</a></li>
+    <li><a href="thoroughbred.html">🐎 サラブレッドの休憩所</a></li>
+    <li><a href="heisei.html">📚 平成文化資料室</a></li>
+  </ul>
+
+</nav>
+  </aside>
+
+  <!-- 右側：メインコンテンツ -->
+  <div class="main-content">
+
+    <!-- ウェルカムメッセージ -->
+    <section class="home-welcome">
+      <h2>☆ 秘密結社「お茶を。」へようこそ ☆</h2>
+
+      <p class="mofu-face">(ᐡ - ﻌ - ᐡ)っ🍵</p>
+
+      <p>まずは、お茶でもいかがですか？</p>
+
+      <p>
+        笑ってもよし、泣いてもよし、<br>
+        黙って茶をすすってもよし。
+      </p>
+
+      <p class="tea-motto">どんな時でも、お茶を。</p>
+    </section>
+
+    <!-- お知らせ -->
+    <section class="news">
+      <h2>☆ お知らせ ☆</h2>
+
+      <div class="home-news-box">
+        <p>
+          <span class="new-mark">NEW!!</span><br>
+          秘密結社「お茶を。」公式ホームページ開設！
+        </p>
+
+        <p class="more-link">
+          <a href="news.html">≫ お知らせ一覧へ</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 更新履歴 -->
+    <section class="update-history">
+      <h2>☆ 更新履歴 ☆</h2>
+
+      <ul class="home-history-list">
+        <li>
+          <time datetime="2026-12-01">2026/12/01</time>
+          公式ホームページ開設。
+        </li>
+        <li>
+          <time datetime="2026-11-29">2026/11/29</time>
+          平成文化資料室を設置。
+        </li>
+        <li>
+          <time datetime="2026-11-29">2026/11/29</time>
+          お茶飲み掲示板の入口を設置。
+        </li>
+      </ul>
+
+      <p class="more-link">
+        <a href="history.html">≫ 更新履歴一覧へ</a>
+      </p>
+    </section>
+
+    <!-- 公式機関誌 -->
+    <section class="official-blog">
+      <h2>☆ 公式機関誌 ☆</h2>
+
+      <p>当結社の日常や活動内容を綴っております。</p>
+
+      <button class="official-blog-button" disabled>
+        ≫ 公式機関誌を読む ≪
+      </button>
+
+      <p class="blog-status">☆ 公開準備中 ☆</p>
+    </section>
+
+    <!-- 工事中メッセージ -->
+    <section class="construction">
+      <p class="construction-message">
+        🚧 ☆ ただいま絶賛工事中 ☆ 🚧
+      </p>
+
+      <p>また遊びに来てね♡</p>
+    </section>
+
+  </div>
+
+
+</main>
+
+  <footer>
+    <!-- サイトの最後に表示する情報 -->
+    <div class="footer">
+     <p>© 秘密結社「お茶を。」 Since 1999</p>
+     <p>当サイトはリンクフリーです☆相互リンク希望☆</p>
+     <p>キリ番踏んだ人はBBSに報告してね☆</p>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>

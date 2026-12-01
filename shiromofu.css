@@ -1,0 +1,228 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* お部屋全体 */
+.room-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* 白モフのお出迎え */
+.welcome {
+    background-color: #fff0f8;
+    border: 2px dashed #ff69b4;
+    padding: 25px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* 白モフのお顔 */
+.shiromofu-face {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* お出迎えの見出し */
+.welcome h2 {
+    color: #ff1493;
+    font-size: 24px;
+}
+
+/* お部屋のメニュー */
+.room-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* コンテンツの枠 */
+.room-item {
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+/* 奇数番目 */
+.room-item:nth-child(odd) {
+    background-color: #e0ffff;
+}
+
+/* 偶数番目 */
+.room-item:nth-child(even) {
+    background-color: #fff0f8;
+}
+
+/* コンテンツの見出し */
+.room-item h2 {
+    color: #333399;
+    font-size: 18px;
+    border-bottom: 2px dotted #ff69b4;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+/* 準備中の表示 */
+.coming-soon {
+    color: #ff1493;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* 白モフの夢 */
+.dream-box {
+    background-color: #ffffe0;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.dream-box h2 {
+    color: #ff1493;
+    font-size: 22px;
+}
+
+/* 開発状況 */
+.development-status {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .room-box {
+        padding: 10px;
+    }
+
+    .room-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .shiromofu-face {
+        font-size: 28px;
+    }
+
+    .room-item {
+        padding: 15px;
+    }
+}
+
+
+/* ========================================
+   白モフの表情切り替え機能
+   ======================================== */
+
+/* 白モフのディスプレイ */
+.face-display {
+    background-color: #ffffff;
+    border: 4px inset #c0c0c0;
+    padding: 10px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* SVGの表示サイズ */
+.face-svg {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* 白モフのセリフ */
+#mofu-message {
+    color: #ff1493;
+    font-size: 15px;
+    font-weight: bold;
+    min-height: 3em;
+    margin: 0;
+}
+
+/* 表情切り替えボタンの配置 */
+.face-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 15px 0;
+}
+
+/* 平成風の立体ボタン */
+.face-buttons button {
+    background-color: #c0c0c0;
+    color: #333399;
+    border: 3px outset #c0c0c0;
+    padding: 10px 5px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* マウスを乗せたとき */
+.face-buttons button:hover {
+    background-color: #ffb6c1;
+}
+
+/* ボタンを押したとき */
+.face-buttons button:active {
+    border-style: inset;
+}
+
+/* 遊び方の案内 */
+.face-guide {
+    color: #ff1493;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+

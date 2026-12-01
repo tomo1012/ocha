@@ -1,0 +1,188 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 掲示板ページ全体 */
+.bbs-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* 白モフのお出迎え */
+.welcome {
+    background-color: #fff0f8;
+    border: 2px dashed #ff69b4;
+    padding: 25px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* 白モフのお顔 */
+.shiromofu-face {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* お出迎えの見出し */
+.welcome h2 {
+    color: #ff1493;
+    font-size: 24px;
+}
+
+/* 掲示板のお約束 */
+.rules-box {
+    background-color: #ffffe0;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.rules-box h2 {
+    color: #ff1493;
+    font-size: 22px;
+    border-bottom: 2px dotted #ff69b4;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* お約束の一覧 */
+.rules-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    text-align: left;
+}
+
+/* お約束の各項目 */
+.rules-list li {
+    position: relative;
+    padding-left: 30px;
+    margin: 12px 0;
+}
+
+/* 各項目の先頭にお茶マーク */
+.rules-list li::before {
+    content: "🍵";
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* 掲示板への入室エリア */
+.entrance {
+    padding: 25px 10px;
+    margin-bottom: 20px;
+}
+
+/* 平成風の入室ボタン */
+.bbs-button {
+    display: inline-block;
+    background-color: #c0c0c0;
+    color: #333399;
+    border: 4px outset #c0c0c0;
+    padding: 15px 30px;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* マウスを乗せたとき */
+.bbs-button:not(:disabled):hover {
+    background-color: #ffb6c1;
+    color: #ff1493;
+}
+
+/* ボタンを押したとき */
+.bbs-button:not(:disabled):active {
+    border-style: inset;
+}
+
+/* 開設準備中のボタン */
+.bbs-button:disabled {
+    color: #808080;
+    cursor: default;
+}
+
+/* 準備中メッセージ */
+.coming-soon {
+    color: #ff1493;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .bbs-box {
+        padding: 10px;
+    }
+
+    .welcome,
+    .rules-box {
+        padding: 15px;
+    }
+
+    .welcome h2,
+    .rules-box h2 {
+        font-size: 18px;
+    }
+
+    .shiromofu-face {
+        font-size: 28px;
+    }
+
+    .bbs-button {
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+}

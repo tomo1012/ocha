@@ -1,0 +1,317 @@
+
+/* ページ全体 */
+body {
+    background-color: #00ffff;
+    color: #333399;
+    font-family: "MS PGothic", "ＭＳ Ｐゴシック", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ページタイトル */
+h1 {
+    color: #ff1493;
+    text-shadow: 2px 2px #c0c0c0;
+    font-size: 32px;
+}
+
+/* サブタイトル */
+.subtitle {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 食堂ページ全体 */
+.kitchen-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px solid #ff69b4;
+}
+
+/* 世界の国旗ライン */
+.flag-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0 25px;
+}
+
+/* 国旗ラインの画像 */
+.flag-line img {
+    width: 40px;
+    height: 26px;
+    object-fit: contain;
+}
+
+/* 食堂のご案内 */
+.welcome {
+    background-color: #fff0f8;
+    border: 2px dashed #ff69b4;
+    padding: 25px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.welcome h2 {
+    color: #ff1493;
+    font-size: 24px;
+}
+
+/* 各コーナーの見出し */
+.section-title {
+    background-color: #ff69b4;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px;
+    margin-top: 0;
+}
+
+/* メニュー全体 */
+.menu-box {
+    background-color: #ffffe0;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* メニュー1件分 */
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 10px;
+    border-bottom: 2px dotted #ff69b4;
+    text-align: left;
+}
+
+/* 各国の国旗 */
+.country-flag {
+    width: 80px;
+    height: 55px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* メニューの説明 */
+.menu-description {
+    flex: 1;
+    line-height: 1.6;
+}
+
+.menu-description h3 {
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.menu-description p {
+    margin: 5px 0;
+}
+
+/* 料理名 */
+.dish-name {
+    color: #ff1493;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 食文化と言葉 */
+.culture-box {
+    background-color: #e0ffff;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.culture-box h3 {
+    color: #ff1493;
+}
+
+/* 世界のおいしい！一覧表 */
+.language-table {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.language-table th {
+    background-color: #ff69b4;
+    color: #ffffff;
+    border: 1px solid #ff69b4;
+    padding: 10px;
+}
+
+.language-table td {
+    border: 1px solid #ff69b4;
+    padding: 12px;
+    text-align: left;
+}
+
+.language-table tr:nth-child(even) {
+    background-color: #fff0f8;
+}
+
+.language-table td:last-child {
+    font-weight: bold;
+}
+
+/* 表の中の国旗 */
+.language-table img {
+    width: 30px;
+    height: 20px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* 食堂の日誌 */
+.blog-box {
+    background-color: #fff0f8;
+    border: 2px solid #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* 平成風の立体ボタン */
+.blog-button {
+    display: inline-block;
+    background-color: #c0c0c0;
+    color: #333399;
+    border: 4px outset #c0c0c0;
+    padding: 12px 20px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.blog-button:not(:disabled):hover {
+    background-color: #ffb6c1;
+    color: #ff1493;
+}
+
+.blog-button:not(:disabled):active {
+    border-style: inset;
+}
+
+.blog-button:disabled {
+    color: #808080;
+    cursor: default;
+}
+
+/* 準備中メッセージ */
+.coming-soon {
+    color: #ff1493;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* 白モフのお茶サービス */
+.shiromofu {
+    background-color: #ffffe0;
+    border: 2px dashed #ff69b4;
+    padding: 20px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.shiromofu-face {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* 合言葉 */
+.slogan {
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* フッター */
+footer {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .kitchen-box {
+        padding: 10px;
+    }
+
+    .welcome,
+    .menu-box,
+    .culture-box,
+    .blog-box {
+        padding: 12px;
+    }
+
+    .welcome h2,
+    .section-title {
+        font-size: 18px;
+    }
+
+    .flag-line {
+        gap: 6px;
+    }
+
+    .flag-line img {
+        width: 30px;
+        height: 20px;
+    }
+
+    .country-flag {
+        width: 55px;
+        height: 38px;
+    }
+
+    .menu-item {
+        gap: 12px;
+        padding: 15px 5px;
+    }
+
+    .dish-name {
+        font-size: 18px;
+    }
+
+    .language-table td,
+    .language-table th {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .language-table img {
+        width: 24px;
+        height: 16px;
+        margin-right: 4px;
+    }
+
+    .blog-button {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .shiromofu-face {
+        font-size: 28px;
+    }
+}
